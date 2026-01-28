@@ -1,0 +1,10 @@
+{
+  "type": "staking_tx_confirmed",
+  "timestamp": "2026-01-28T12:00:00Z",
+  "asset": "BNB",
+  "network": "BSC",
+  "amount": 2500,
+  "txid": "0xbnb123...",
+  "verification_url": "https://bscscan.com/tx/0xbnb123...",
+  "proof_hash": "proof_hash_example_bnb"
+}
